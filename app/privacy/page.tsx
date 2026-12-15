@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="text-[#1F1F23]/60 text-center text-sm mb-12">
-            <strong>Effective Date:</strong> July 17, 2025 &mdash; <strong>Last Updated:</strong> December 21, 2025
+            <strong>Effective Date:</strong> July 17, 2025 &mdash; <strong>Last Updated:</strong> December 15, 2026
           </p>
 
           <div className="prose prose-lg prose-headings:font-medium prose-headings:tracking-tight max-w-none text-[#1F1F23]/80">
@@ -33,7 +33,8 @@ export default function PrivacyPolicyPage() {
             <ul>
               <li><strong>Usage Data</strong>: App usage patterns, feature usage, and performance metrics</li>
               <li><strong>Device Information</strong>: Device type, operating system version, app version</li>
-              <li><strong>Technical Data</strong>: Crash reports, error logs (anonymized)</li>
+              <li><strong>Device ID</strong>: An identifier for your app installation, used for analytics and app functionality</li>
+              <li><strong>Technical Data</strong>: Crash reports and error logs, linked to your account ID so we can investigate problems</li>
             </ul>
 
             <h2>How We Use Your Information</h2>
